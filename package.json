@@ -1,0 +1,19 @@
+{
+  "name": "openslab-installer",
+  "version": "1.0.0",
+  "description": "Descarga e instala la última versión de OpenSlab para Windows desde GitHub Releases.",
+  "license": "UNLICENSED",
+  "private": true,
+  "bin": {
+    "openslab-installer": "install.js"
+  },
+  "files": [
+    "install.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32"
+  ]
+}
