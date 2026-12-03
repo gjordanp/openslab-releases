@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="OpenSlab">
+  <title>OpenSlab</title>
+  <defs>
+    <clipPath id="c"><rect x="14" y="14" width="92" height="92" rx="20"/></clipPath>
+    <path id="w" d="M-30 104C10 90 30 96 52 66S96 34 150 6L150 -60L-60 -60L-60 104Z"/>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="#0B1220"/>
+  <g clip-path="url(#c)">
+    <rect width="120" height="120" fill="#EF4444"/>
+    <use href="#w" transform="translate(24 24)" fill="#FACC15"/>
+    <use href="#w" transform="translate(2 2)" fill="#22D3EE"/>
+    <use href="#w" transform="translate(-20 -20)" fill="#1D4ED8"/>
+  </g>
+</svg>
